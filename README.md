@@ -4,12 +4,12 @@ Supplemental material and reproducibility artifact for the VLDB 2027 Experiment,
 
 ## Download
 
-The complete artifact is attached to the release **v1.77** of this repository:
+The complete artifact is attached to the release **v1.78** of this repository:
 
-https://github.com/yanjunluo51/vldb2027-record-admission/releases/tag/v1.77
+https://github.com/yanjunluo51/vldb2027-record-admission/releases/tag/v1.78
 
-- File: `record-admission-artifact-v1.77.zip` (about 371 MB)
-- SHA-256: `1e52278a802b2d9ee848f8ac3b911fced4a55b34fdb2029d9932063333f9181d`
+- File: `record-admission-artifact-v1.78.zip` (about 399 MB)
+- SHA-256: `c05de47db922b84f343555a5efd3a9ba31da6f500af7eea5fd28827d01680587`
 
 ## Quick start
 
@@ -39,4 +39,4 @@ Dependency installation uses the network. The replay uses saved data and needs n
 
 The archive combines components under different terms. See `LICENSE.md` and `LICENSES_AND_SCOPE.md`.
 
-Earlier releases contain the same artifact with earlier wording of the paper.
+Earlier releases contain earlier versions of the paper and the artifact.
