@@ -4,12 +4,12 @@ Supplemental material and reproducibility artifact for the VLDB 2027 Experiment,
 
 ## Download
 
-The complete artifact is attached to the release **v1.85** of this repository:
+The complete artifact is attached to the release **v1.86** of this repository:
 
-https://github.com/yanjunluo51/vldb2027-record-admission/releases/tag/v1.85
+https://github.com/yanjunluo51/vldb2027-record-admission/releases/tag/v1.86
 
-- File: `record-admission-artifact-v1.85.zip` (about 399 MB)
-- SHA-256: `31bccece305ca170e5807d19d68189673fef06deb6a7cff1c8d51baf27c94440`
+- File: `record-admission-artifact-v1.86.zip` (about 399 MB)
+- SHA-256: `1b414c4497ef9dfc1c8173be98f636a339ae80425ffba860b68c358c37148234`
 
 ## Quick start
 
